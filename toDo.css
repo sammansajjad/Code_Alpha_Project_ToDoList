@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 450px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-section > input[type="text"] {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.datetime-row {
+    display: flex;
+    gap: 8px;
+}
+
+.datetime-row input {
+    flex: 1;
+    padding: 8px;
+    font-size: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.task-text {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.task-meta {
+    font-size: 12px;
+    color: #888;
+    display: flex;
+    gap: 10px;
+}
+
+.task-meta span {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.completed .task-meta {
+    opacity: 0.5;
+}
+
+/* Overdue highlight */
+.overdue .task-meta {
+    color: #e53935;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.actions button {
+    padding: 5px 9px;
+    font-size: 12px;
+    border-radius: 5px;
+    background-color: #ddd;
+    color: #333;
+}
+
+.actions button:hover {
+    background-color: #bbb;
+}
+
+.actions .delete-btn {
+    background-color: #ff5252;
+    color: white;
+}
+
+.actions .delete-btn:hover {
+    background-color: #e53935;
+}
+
+.actions .complete-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.actions .complete-btn:hover {
+    background-color: #45a049;
+}
